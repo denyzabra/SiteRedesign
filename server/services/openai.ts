@@ -136,8 +136,14 @@ Guidelines:
     });
 
     return response.choices[0].message.content || "I'm sorry, I couldn't process that request. Please try again or contact our support team.";
-  } catch (error) {
+  } catch (error: any) {
     console.error("OpenAI API error:", error);
+    
+    // Check if it's a rate limit or quota error
+    if (error.status === 429 || error.code === 'insufficient_quota') {
+      return "I'm currently experiencing high demand. For immediate assistance with our services including website design, hosting, email solutions, or digital marketing, please contact us directly:\n\n📞 Call: +256 414 691 240 or +256 393 256 581\n📧 Email: enquiries@logos.co.ug\n💬 WhatsApp: +256 776 209 661\n\nOur experts are ready to help you transform your business online!";
+    }
+    
     return "I'm experiencing technical difficulties right now. Please contact our team directly at +256 414 691 240 or enquiries@logos.co.ug for assistance.";
   }
 }
