@@ -19,18 +19,18 @@ export default function HeroSection() {
       </div>
 
       <div className="relative container mx-auto px-4 py-20 lg:py-32">
-        <div className="max-w-4xl mx-auto text-center animate-fade-in">
-          <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+        <div className="max-w-4xl mx-auto text-center">
+          <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight animate-slide-up">
             SHIFT YOUR BUSINESS ONLINE
           </h1>
-          <p className="text-xl lg:text-2xl mb-8 text-purple-100">
+          <p className="text-xl lg:text-2xl mb-8 text-purple-100 animate-slide-up animate-stagger-1">
             Get a secure internet address and reach more clients.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button className="bg-logos-accent hover:bg-green-600 text-white px-8 py-4 text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up animate-stagger-2">
+            <Button className="bg-logos-accent hover:bg-green-600 text-white px-8 py-4 text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl">
               Get Started Today
             </Button>
-            <Button variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-logos-primary px-8 py-4 text-lg font-semibold transition-all duration-300">
+            <Button variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-logos-primary px-8 py-4 text-lg font-semibold transition-all duration-300 hover:shadow-lg">
               View Our Work
             </Button>
           </div>

@@ -92,10 +92,11 @@ export default function AIChatWidget() {
       {!isOpen && (
         <Button
           onClick={() => setIsOpen(true)}
-          className="bg-logos-primary hover:bg-purple-800 text-white p-4 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110 animate-bounce-gentle"
+          className="bg-logos-primary hover:bg-purple-800 text-white p-4 rounded-full shadow-xl transition-all duration-300 transform hover:scale-110 animate-float group relative"
           size="lg"
         >
-          <MessageCircle className="w-6 h-6" />
+          <MessageCircle className="w-6 h-6 group-hover:scale-110 transition-transform duration-300" />
+          <div className="absolute -top-1 -right-1 w-4 h-4 bg-logos-accent rounded-full animate-pulse"></div>
         </Button>
       )}
 

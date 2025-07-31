@@ -6,9 +6,9 @@ export default function Footer() {
           <div>
             <div className="mb-6">
               <img 
-                src="/attached_assets/logo_1753968548807.png" 
-                alt="LOGOS professional website services logo in Uganda" 
-                className="h-12 brightness-0 invert"
+                src="/attached_assets/logoslogo_1753970262125.jpg" 
+                alt="LOGOS Managed IT Services - Professional website services in Uganda" 
+                className="h-12 brightness-0 invert transition-transform duration-300 hover:scale-105"
               />
             </div>
             <p className="text-gray-300 mb-6">

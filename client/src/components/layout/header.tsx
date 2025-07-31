@@ -76,21 +76,42 @@ export default function Header() {
             {/* Logo */}
             <div className="flex items-center">
               <img 
-                src="/attached_assets/logo_1753968548807.png" 
-                alt="LOGOS professional website services logo in Uganda" 
-                className="h-12"
+                src="/attached_assets/logoslogo_1753970262125.jpg" 
+                alt="LOGOS Managed IT Services - Professional website services in Uganda" 
+                className="h-12 transition-transform duration-300 hover:scale-105"
               />
             </div>
 
             {/* Desktop Navigation */}
-            <nav className="hidden lg:flex space-x-8">
-              <a href="/" className="text-gray-700 hover:text-logos-primary transition-colors duration-200 font-medium">Home</a>
-              <a href="https://client.logoswebsiteservices.com/cart.php?a=add&domain=register" target="_blank" className="text-gray-700 hover:text-logos-primary transition-colors duration-200 font-medium">Register Online</a>
-              <a href="/website-design" className="text-gray-700 hover:text-logos-primary transition-colors duration-200 font-medium">Get A Website</a>
-              <a href="/managed-hosting" className="text-gray-700 hover:text-logos-primary transition-colors duration-200 font-medium">Managed Hosting</a>
-              <a href="/get-emails" className="text-gray-700 hover:text-logos-primary transition-colors duration-200 font-medium">Get Emails</a>
-              <a href="/get-logo" className="text-gray-700 hover:text-logos-primary transition-colors duration-200 font-medium">Get A Logo</a>
-              <a href="/digital-marketing" className="text-gray-700 hover:text-logos-primary transition-colors duration-200 font-medium">Digital Marketing</a>
+            <nav className="hidden lg:flex space-x-1">
+              <a href="/" className="px-4 py-2 text-gray-700 hover:text-logos-primary hover:bg-purple-50 rounded-lg transition-all duration-300 font-medium relative group">
+                Home
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-logos-primary group-hover:w-full transition-all duration-300"></span>
+              </a>
+              <a href="https://client.logoswebsiteservices.com/cart.php?a=add&domain=register" target="_blank" className="px-4 py-2 text-gray-700 hover:text-logos-primary hover:bg-purple-50 rounded-lg transition-all duration-300 font-medium relative group">
+                Register Online
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-logos-primary group-hover:w-full transition-all duration-300"></span>
+              </a>
+              <a href="/website-design" className="px-4 py-2 text-gray-700 hover:text-logos-primary hover:bg-purple-50 rounded-lg transition-all duration-300 font-medium relative group">
+                Get A Website
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-logos-primary group-hover:w-full transition-all duration-300"></span>
+              </a>
+              <a href="/managed-hosting" className="px-4 py-2 text-gray-700 hover:text-logos-primary hover:bg-purple-50 rounded-lg transition-all duration-300 font-medium relative group">
+                Managed Hosting
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-logos-primary group-hover:w-full transition-all duration-300"></span>
+              </a>
+              <a href="/get-emails" className="px-4 py-2 text-gray-700 hover:text-logos-primary hover:bg-purple-50 rounded-lg transition-all duration-300 font-medium relative group">
+                Get Emails
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-logos-primary group-hover:w-full transition-all duration-300"></span>
+              </a>
+              <a href="/get-logo" className="px-4 py-2 text-gray-700 hover:text-logos-primary hover:bg-purple-50 rounded-lg transition-all duration-300 font-medium relative group">
+                Get A Logo
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-logos-primary group-hover:w-full transition-all duration-300"></span>
+              </a>
+              <a href="/digital-marketing" className="px-4 py-2 text-gray-700 hover:text-logos-primary hover:bg-purple-50 rounded-lg transition-all duration-300 font-medium relative group">
+                Digital Marketing
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-logos-primary group-hover:w-full transition-all duration-300"></span>
+              </a>
             </nav>
 
             {/* Mobile Menu Button */}

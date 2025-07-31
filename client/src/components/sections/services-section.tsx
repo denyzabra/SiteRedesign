@@ -68,16 +68,16 @@ export default function ServicesSection() {
           {services.map((service, index) => (
             <Card 
               key={service.id} 
-              className="group hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2"
+              className={`group hover:shadow-xl transition-all duration-500 transform hover:-translate-y-3 animate-scale-in animate-stagger-${index + 1}`}
             >
               <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 bg-logos-primary rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                <div className="w-16 h-16 bg-logos-primary rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-125 group-hover:rotate-6 transition-all duration-300 animate-pulse-gentle">
                   <service.icon className="w-8 h-8 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">{service.title}</h3>
-                <p className="text-gray-600 mb-6">{service.description}</p>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 group-hover:text-logos-primary transition-colors duration-300">{service.title}</h3>
+                <p className="text-gray-600 mb-6 leading-relaxed">{service.description}</p>
                 <a href={service.link} target={service.id === "domain" ? "_blank" : "_self"}>
-                  <Button className="bg-logos-primary hover:bg-purple-800 text-white">
+                  <Button className="bg-logos-primary hover:bg-purple-800 text-white transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
                     {service.buttonText}
                   </Button>
                 </a>
