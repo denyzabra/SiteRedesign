@@ -4,6 +4,7 @@ import AIChatWidget from "@/components/chat/ai-chat-widget";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Cloud, Server, Shield, Zap, Clock, CheckCircle, Users, TrendingUp, Cpu, Database } from "lucide-react";
+import { ServerIllustration, CloudIllustration } from "@/components/ui/tech-illustrations";
 
 export default function ManagedHosting() {
   const hostingPlans = [
@@ -97,17 +98,35 @@ export default function ManagedHosting() {
         </div>
         
         <div className="container mx-auto px-4 relative">
-          <div className="text-center animate-slide-up">
-            <div className="inline-flex items-center bg-logos-accent/20 text-logos-accent px-6 py-3 rounded-full text-sm font-semibold mb-6 backdrop-blur-sm">
-              <Cloud className="w-4 h-4 mr-2" />
-              Powered by Cloudways Platform
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="animate-slide-in-left">
+              <div className="inline-flex items-center bg-logos-accent/20 text-logos-accent px-6 py-3 rounded-full text-sm font-semibold mb-6 backdrop-blur-sm">
+                <Cloud className="w-4 h-4 mr-2" />
+                Powered by Cloudways Platform
+              </div>
+              <h1 className="text-4xl lg:text-6xl font-bold mb-6">
+                MANAGED HOSTING
+              </h1>
+              <p className="text-xl text-purple-100 leading-relaxed mb-8">
+                Power your business with zero hassle - unmatched performance, fastest speed, highest uptime
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button className="bg-gradient-to-r from-logos-accent to-green-500 hover:from-green-500 hover:to-logos-accent text-white px-8 py-4 text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl rounded-xl">
+                  Start Hosting
+                </Button>
+                <Button variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-logos-primary px-8 py-4 text-lg font-semibold transition-all duration-300 hover:shadow-lg rounded-xl">
+                  Compare Plans
+                </Button>
+              </div>
             </div>
-            <h1 className="text-4xl lg:text-6xl font-bold mb-6">
-              MANAGED HOSTING
-            </h1>
-            <p className="text-xl text-purple-100 max-w-2xl mx-auto leading-relaxed">
-              Power your business with zero hassle - unmatched performance, fastest speed, highest uptime
-            </p>
+            
+            <div className="animate-slide-in-right">
+              <div className="relative bg-gradient-to-br from-purple-50 to-white rounded-2xl shadow-2xl overflow-hidden p-8 transform rotate-1 hover:rotate-0 transition-transform duration-500">
+                <div className="h-64">
+                  <CloudIllustration />
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -128,66 +147,9 @@ export default function ManagedHosting() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
             <div className="animate-slide-in-left">
-              <div className="relative group">
-                {/* Tech cloud hosting visualization */}
-                <div className="relative bg-gradient-to-br from-logos-primary to-purple-900 rounded-2xl p-8 shadow-2xl overflow-hidden">
-                  <div className="absolute inset-0 bg-gradient-to-r from-logos-accent/20 to-transparent"></div>
-                  
-                  {/* Cloud infrastructure mockup */}
-                  <div className="relative space-y-6">
-                    {/* Cloud servers */}
-                    <div className="flex justify-center items-center space-x-4">
-                      <div className="w-16 h-12 bg-white/20 rounded-lg flex items-center justify-center backdrop-blur-sm">
-                        <Server className="w-6 h-6 text-white" />
-                      </div>
-                      <div className="w-16 h-12 bg-white/20 rounded-lg flex items-center justify-center backdrop-blur-sm">
-                        <Cpu className="w-6 h-6 text-white" />
-                      </div>
-                      <div className="w-16 h-12 bg-white/20 rounded-lg flex items-center justify-center backdrop-blur-sm">
-                        <Database className="w-6 h-6 text-white" />
-                      </div>
-                    </div>
-                    
-                    {/* Connection lines */}
-                    <div className="flex justify-center">
-                      <div className="grid grid-cols-3 gap-8 w-48">
-                        <div className="h-px bg-gradient-to-r from-transparent via-white/50 to-transparent"></div>
-                        <div className="h-px bg-gradient-to-r from-transparent via-white/50 to-transparent"></div>
-                        <div className="h-px bg-gradient-to-r from-transparent via-white/50 to-transparent"></div>
-                      </div>
-                    </div>
-                    
-                    {/* Central cloud */}
-                    <div className="flex justify-center">
-                      <div className="w-20 h-20 bg-gradient-to-r from-logos-accent to-green-500 rounded-full flex items-center justify-center shadow-xl animate-pulse-slow">
-                        <Cloud className="w-10 h-10 text-white" />
-                      </div>
-                    </div>
-                    
-                    {/* Performance indicators */}
-                    <div className="grid grid-cols-3 gap-4 text-center text-white text-sm">
-                      <div className="bg-white/10 rounded-lg p-3 backdrop-blur-sm">
-                        <div className="font-bold text-logos-accent">99.9%</div>
-                        <div className="text-xs">Uptime</div>
-                      </div>
-                      <div className="bg-white/10 rounded-lg p-3 backdrop-blur-sm">
-                        <div className="font-bold text-logos-accent">24/7</div>
-                        <div className="text-xs">Support</div>
-                      </div>
-                      <div className="bg-white/10 rounded-lg p-3 backdrop-blur-sm">
-                        <div className="font-bold text-logos-accent">Fast</div>
-                        <div className="text-xs">Loading</div>
-                      </div>
-                    </div>
-                  </div>
-                  
-                  {/* Floating icons */}
-                  <div className="absolute -top-4 -right-4 w-16 h-16 bg-gradient-to-r from-logos-accent to-green-500 rounded-full flex items-center justify-center animate-bounce-gentle shadow-lg">
-                    <Zap className="w-8 h-8 text-white" />
-                  </div>
-                  <div className="absolute -bottom-4 -left-4 w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center animate-float shadow-lg">
-                    <Shield className="w-6 h-6 text-white" />
-                  </div>
+              <div className="relative bg-gradient-to-br from-purple-50 to-white rounded-2xl shadow-2xl overflow-hidden p-8">
+                <div className="h-64">
+                  <ServerIllustration />
                 </div>
               </div>
             </div>

@@ -4,6 +4,7 @@ import AIChatWidget from "@/components/chat/ai-chat-widget";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Mail, Shield, Globe, Users, Smartphone, Cloud, CheckCircle, Settings, Lock, Zap } from "lucide-react";
+import { EmailIllustration } from "@/components/ui/tech-illustrations";
 
 export default function GetEmails() {
   return (
@@ -20,17 +21,35 @@ export default function GetEmails() {
         </div>
         
         <div className="container mx-auto px-4 relative">
-          <div className="text-center animate-slide-up">
-            <div className="inline-flex items-center bg-logos-accent/20 text-logos-accent px-6 py-3 rounded-full text-sm font-semibold mb-6 backdrop-blur-sm">
-              <Mail className="w-4 h-4 mr-2" />
-              Professional Email Solutions
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="animate-slide-in-left">
+              <div className="inline-flex items-center bg-logos-accent/20 text-logos-accent px-6 py-3 rounded-full text-sm font-semibold mb-6 backdrop-blur-sm">
+                <Mail className="w-4 h-4 mr-2" />
+                Professional Email Solutions
+              </div>
+              <h1 className="text-4xl lg:text-6xl font-bold mb-6">
+                GET EMAILS
+              </h1>
+              <p className="text-xl text-purple-100 leading-relaxed mb-8">
+                Boost your credibility with professional business email addresses that build trust and confidence
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button className="bg-gradient-to-r from-logos-accent to-green-500 hover:from-green-500 hover:to-logos-accent text-white px-8 py-4 text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl rounded-xl">
+                  Get Business Email
+                </Button>
+                <Button variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-logos-primary px-8 py-4 text-lg font-semibold transition-all duration-300 hover:shadow-lg rounded-xl">
+                  View Plans
+                </Button>
+              </div>
             </div>
-            <h1 className="text-4xl lg:text-6xl font-bold mb-6">
-              GET EMAILS
-            </h1>
-            <p className="text-xl text-purple-100 max-w-2xl mx-auto leading-relaxed">
-              Boost your credibility with professional business email addresses that build trust and confidence
-            </p>
+            
+            <div className="animate-slide-in-right">
+              <div className="relative bg-gradient-to-br from-purple-50 to-white rounded-2xl shadow-2xl overflow-hidden p-8 transform rotate-1 hover:rotate-0 transition-transform duration-500">
+                <div className="h-64">
+                  <EmailIllustration />
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

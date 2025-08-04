@@ -2,6 +2,39 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Performance optimizations for faster loading */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optimize fonts loading */
+@layer base {
+  body {
+    font-display: swap;
+  }
+}
+
+/* Critical performance CSS - reduce layout shifts */
+img {
+  height: auto;
+  max-width: 100%;
+}
+
+/* Hardware acceleration for animations */
+.animate-slide-in-left,
+.animate-slide-in-right,
+.animate-slide-up,
+.animate-scale-in,
+.animate-float,
+.animate-bounce-gentle {
+  will-change: transform;
+  transform: translateZ(0);
+}
+
 :root {
   --background: hsl(0, 0%, 100%);
   --foreground: hsl(20, 14.3%, 4.1%);

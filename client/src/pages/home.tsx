@@ -4,6 +4,7 @@ import AIChatWidget from "@/components/chat/ai-chat-widget";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { CheckCircle, Globe, Lock, Zap, Shield, Users, Clock, Star, TrendingUp, Award, Server, Monitor, Mail, Palette, Search, ShoppingCart } from "lucide-react";
+import { WebsiteIllustration, ServerIllustration, EmailIllustration, LogoIllustration, MarketingIllustration, CloudIllustration } from "@/components/ui/tech-illustrations";
 
 export default function Home() {
   return (
@@ -51,35 +52,14 @@ export default function Home() {
             
             <div className="animate-slide-in-right">
               <div className="relative group">
-                {/* Website mockup */}
-                <div className="relative bg-white rounded-2xl shadow-2xl overflow-hidden transform rotate-3 group-hover:rotate-0 transition-transform duration-500">
-                  {/* Browser chrome */}
-                  <div className="bg-gray-800 px-4 py-3 flex items-center gap-2">
-                    <div className="flex gap-2">
-                      <div className="w-3 h-3 bg-red-500 rounded-full"></div>
-                      <div className="w-3 h-3 bg-yellow-500 rounded-full"></div>
-                      <div className="w-3 h-3 bg-green-500 rounded-full"></div>
-                    </div>
-                    <div className="flex-1 bg-gray-700 rounded px-3 py-1 ml-4">
-                      <span className="text-gray-300 text-xs">logoswebsiteservices.com</span>
-                    </div>
-                  </div>
-                  
-                  {/* Website content */}
-                  <div className="p-6 bg-gradient-to-br from-purple-50 to-white">
-                    <div className="h-6 bg-gradient-to-r from-logos-primary to-purple-600 rounded mb-4"></div>
-                    <div className="space-y-3">
-                      <div className="h-4 bg-gray-200 rounded w-3/4"></div>
-                      <div className="h-4 bg-gray-200 rounded w-1/2"></div>
-                      <div className="h-4 bg-gray-200 rounded w-2/3"></div>
-                    </div>
-                    <div className="mt-4 h-20 bg-gradient-to-r from-logos-accent to-green-500 rounded-lg flex items-center justify-center">
-                      <span className="text-white font-semibold">Your Website</span>
-                    </div>
+                {/* Tech illustration */}
+                <div className="relative bg-gradient-to-br from-purple-50 to-white rounded-2xl shadow-2xl overflow-hidden p-8 transform rotate-1 group-hover:rotate-0 transition-transform duration-500">
+                  <div className="h-64">
+                    <WebsiteIllustration />
                   </div>
                 </div>
                 
-                {/* Floating icons */}
+                {/* Floating tech icons */}
                 <div className="absolute -top-6 -right-6 w-16 h-16 bg-gradient-to-r from-logos-accent to-green-500 rounded-full flex items-center justify-center animate-bounce-gentle shadow-lg">
                   <Globe className="w-8 h-8 text-white" />
                 </div>
@@ -134,13 +114,18 @@ export default function Home() {
             </div>
 
             <div className="animate-slide-in-right">
-              <div className="bg-white rounded-2xl shadow-xl p-8">
-                <div className="text-center mb-8">
+              <div className="bg-white rounded-2xl shadow-xl p-8 relative overflow-hidden">
+                {/* Background tech illustration */}
+                <div className="absolute top-0 right-0 w-32 h-32 opacity-10">
+                  <CloudIllustration />
+                </div>
+                
+                <div className="text-center mb-8 relative z-10">
                   <h4 className="text-2xl font-bold text-logos-primary mb-4">Domain Pricing</h4>
                   <p className="text-logos-accent font-semibold">10% Discount on all available Domains</p>
                 </div>
                 
-                <div className="space-y-4">
+                <div className="space-y-4 relative z-10">
                   <div className="flex items-center justify-between p-4 bg-gradient-to-r from-blue-50 to-purple-50 rounded-lg border border-blue-200">
                     <div className="flex items-center gap-3">
                       <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg flex items-center justify-center">
