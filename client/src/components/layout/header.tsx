@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Phone, Mail, Lock } from "lucide-react";
+import logoImage from "@assets/logoslogo_1753970262125.jpg";
 
 export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -76,10 +77,21 @@ export default function Header() {
             {/* Logo */}
             <div className="flex items-center">
               <img 
-                src="/attached_assets/logoslogo_1753970262125.jpg" 
+                src={logoImage} 
                 alt="LOGOS Managed IT Services - Professional website services in Uganda" 
                 className="h-12 transition-transform duration-300 hover:scale-105"
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement;
+                  // Fallback to text logo if image fails
+                  target.style.display = 'none';
+                  const fallback = target.nextElementSibling as HTMLElement;
+                  if (fallback) fallback.style.display = 'block';
+                }}
               />
+              <div className="hidden items-center">
+                <div className="text-xl font-bold text-logos-primary">LOGOS</div>
+                <div className="text-sm text-logos-accent ml-2">Managed IT Services</div>
+              </div>
             </div>
 
             {/* Desktop Navigation */}
