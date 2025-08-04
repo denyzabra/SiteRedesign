@@ -7,6 +7,7 @@ This is a modern full-stack web application for LogosAfrica Web Services, a prof
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+Design preferences: Modern, professional designs with beautiful tech imagery and smooth animations while maintaining existing brand colors and content.
 
 ## System Architecture
 
